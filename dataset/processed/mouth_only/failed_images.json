@@ -1,0 +1,9 @@
+{
+    "training": [
+        "C:\\Users\\Priya Jeyakishore\\OneDrive\\Desktop\\Driver_Drowsiness_Detection\\dataset\\raw\\train\\no_yawn\\94.jpg"
+    ],
+    "validation": [
+        "C:\\Users\\Priya Jeyakishore\\OneDrive\\Desktop\\Driver_Drowsiness_Detection\\dataset\\raw\\train\\yawn\\352.jpg"
+    ],
+    "test": []
+}

@@ -1,0 +1,10 @@
+{
+    "eye": {
+        "Closed": 0,
+        "Open": 1
+    },
+    "mouth": {
+        "no_yawn": 0,
+        "yawn": 1
+    }
+}

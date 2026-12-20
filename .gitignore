@@ -12,11 +12,6 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Dataset
-dataset/raw/
-dataset/processed/
-dataset/splits/
-
 # Model files
 *.keras
 *.h5
