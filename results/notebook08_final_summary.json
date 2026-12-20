@@ -1,0 +1,32 @@
+{
+    "Notebook": "08_Temporal_Drowsiness_Analysis",
+    "Decision_Fusion": {
+        "0": "Alert - Open + no_yawn",
+        "1": "Mild Fatigue - Open + yawn",
+        "2": "Severe Fatigue - Closed eyes"
+    },
+    "Models": {
+        "Eye_Model": "MobileNetV2",
+        "Mouth_Model": "MobileNetV2"
+    },
+    "Thresholds": {
+        "Eye": 0.5,
+        "Mouth": 0.45
+    },
+    "Test_Results": {
+        "Eye_Test_Images": 218,
+        "Eye_Accuracy": 1.0,
+        "Mouth_Test_Images": 218,
+        "Mouth_Accuracy": 0.8990825688073395
+    },
+    "Validation": {
+        "Decision_Fusion_Test_Cases": 4,
+        "Passed": 4
+    },
+    "Limitations": [
+        "No synchronized driver video available",
+        "Temporal eye closure analysis not performed",
+        "Overall fatigue-stage accuracy not calculated",
+        "Single-frame predictions require temporal confirmation"
+    ]
+}

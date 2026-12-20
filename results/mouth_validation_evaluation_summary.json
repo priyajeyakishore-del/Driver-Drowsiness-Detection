@@ -1,0 +1,22 @@
+{
+    "Full_Face_Mouth_Model": {
+        "threshold": 0.45,
+        "accuracy": 0.8709677419354839,
+        "precision": 0.8846153846153846,
+        "recall": 0.8518518518518519,
+        "f1_score": 0.8679245283018868,
+        "roc_auc": 0.9433401291199456,
+        "false_positives": 12,
+        "false_negatives": 16
+    },
+    "Mouth_Only_Model": {
+        "threshold": 0.6,
+        "accuracy": 0.9907407407407407,
+        "precision": 0.9906542056074766,
+        "recall": 0.9906542056074766,
+        "f1_score": 0.9906542056074766,
+        "roc_auc": 0.9939981136928749,
+        "false_positives": 1,
+        "false_negatives": 1
+    }
+}

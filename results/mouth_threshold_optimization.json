@@ -1,0 +1,12 @@
+{
+    "model": "MobileNetV2_Mouth",
+    "original_threshold": 0.5,
+    "optimized_threshold": 0.45,
+    "selection_metric": "Validation F1-Score",
+    "validation_accuracy": 0.8709677419354839,
+    "validation_precision": 0.8846153846153846,
+    "validation_recall": 0.8518518518518519,
+    "validation_f1_score": 0.8679245283018868,
+    "false_positives": 12,
+    "false_negatives": 16
+}

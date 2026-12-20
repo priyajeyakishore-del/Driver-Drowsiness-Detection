@@ -1,0 +1,19 @@
+{
+    "Model": "MobileNetV2_Mouth",
+    "Original_Threshold": 0.5,
+    "Optimized_Threshold": 0.45,
+    "Threshold_Selection": "Validation F1-Score",
+    "Test_ROC_AUC": 0.963807760289538,
+    "Original_Test_Accuracy": 0.8761467889908257,
+    "Optimized_Test_Accuracy": 0.8990825688073395,
+    "Original_Test_Precision": 0.9361702127659575,
+    "Optimized_Test_Precision": 0.8990825688073395,
+    "Original_Test_Recall": 0.8073394495412844,
+    "Optimized_Test_Recall": 0.8990825688073395,
+    "Original_Test_F1": 0.8669950738916257,
+    "Optimized_Test_F1": 0.8990825688073395,
+    "Original_False_Positives": 6,
+    "Optimized_False_Positives": 11,
+    "Original_False_Negatives": 21,
+    "Optimized_False_Negatives": 11
+}

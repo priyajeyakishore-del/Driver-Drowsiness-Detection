@@ -1,0 +1,5 @@
+Eye_Prediction,Mouth_Prediction,Expected_Level,Actual_Level,Expected_Stage,Actual_Stage,Test_Result
+Open,no_yawn,0,0,Alert,Alert,PASS
+Open,yawn,1,1,Mild Fatigue,Mild Fatigue,PASS
+Closed,no_yawn,2,2,Severe Fatigue,Severe Fatigue,PASS
+Closed,yawn,2,2,Severe Fatigue,Severe Fatigue,PASS

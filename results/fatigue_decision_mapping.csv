@@ -1,0 +1,5 @@
+Eye_Prediction,Mouth_Prediction,Fatigue_Level,Fatigue_Stage
+Open,no_yawn,0,Alert
+Open,yawn,1,Mild Fatigue
+Closed,no_yawn,2,Severe Fatigue
+Closed,yawn,2,Severe Fatigue

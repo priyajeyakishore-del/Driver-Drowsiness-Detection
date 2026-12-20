@@ -1,0 +1,8 @@
+{
+    "model": "MobileNetV2 Mouth-Only",
+    "optimal_threshold": 0.6,
+    "validation_accuracy": 0.9907407407407407,
+    "validation_precision": 0.9906542056074766,
+    "validation_recall": 0.9906542056074766,
+    "validation_f1_score": 0.9906542056074766
+}

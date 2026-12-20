@@ -1,0 +1,56 @@
+{
+    "Eye_Model": {
+        "Closed": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 109.0
+        },
+        "Open": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 109.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 218.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 218.0
+        }
+    },
+    "Mouth_Model": {
+        "no_yawn": {
+            "precision": 0.8990825688073395,
+            "recall": 0.8990825688073395,
+            "f1-score": 0.8990825688073395,
+            "support": 109.0
+        },
+        "yawn": {
+            "precision": 0.8990825688073395,
+            "recall": 0.8990825688073395,
+            "f1-score": 0.8990825688073395,
+            "support": 109.0
+        },
+        "accuracy": 0.8990825688073395,
+        "macro avg": {
+            "precision": 0.8990825688073395,
+            "recall": 0.8990825688073395,
+            "f1-score": 0.8990825688073395,
+            "support": 218.0
+        },
+        "weighted avg": {
+            "precision": 0.8990825688073395,
+            "recall": 0.8990825688073395,
+            "f1-score": 0.8990825688073395,
+            "support": 218.0
+        }
+    }
+}

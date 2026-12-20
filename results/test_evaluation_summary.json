@@ -1,0 +1,20 @@
+[
+    {
+        "Model":"MobileNetV2 Eye",
+        "Accuracy":1.0,
+        "Precision":1.0,
+        "Recall":1.0,
+        "F1_Score":1.0,
+        "ROC_AUC":1.0,
+        "Test_Images":218
+    },
+    {
+        "Model":"MobileNetV2 Mouth",
+        "Accuracy":0.876146789,
+        "Precision":0.9361702128,
+        "Recall":0.8073394495,
+        "F1_Score":0.8669950739,
+        "ROC_AUC":0.9638077603,
+        "Test_Images":218
+    }
+]

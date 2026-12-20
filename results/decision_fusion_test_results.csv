@@ -1,0 +1,219 @@
+Eye_Actual,Eye_Predicted,Eye_Probability,Mouth_Actual,Mouth_Predicted,Mouth_Probability,Fatigue_Level,Fatigue_Stage
+Closed,Closed,0.0013409946113824844,no_yawn,yawn,0.9078288078308105,2,Severe Fatigue
+Closed,Closed,0.000114613794721663,no_yawn,no_yawn,0.033483121544122696,2,Severe Fatigue
+Closed,Closed,0.013355814851820469,no_yawn,no_yawn,0.013568945229053497,2,Severe Fatigue
+Closed,Closed,6.199200288392603e-05,no_yawn,no_yawn,0.03142965957522392,2,Severe Fatigue
+Closed,Closed,3.996939631178975e-05,no_yawn,no_yawn,0.005377708002924919,2,Severe Fatigue
+Open,Open,0.9999580979347229,yawn,yawn,0.9978184103965759,1,Mild Fatigue
+Open,Open,0.9926964044570923,yawn,yawn,0.9960849285125732,1,Mild Fatigue
+Closed,Closed,0.0003956325235776603,no_yawn,no_yawn,0.22018231451511383,2,Severe Fatigue
+Open,Open,0.99905925989151,yawn,yawn,0.9992856383323669,1,Mild Fatigue
+Open,Open,0.9747240543365479,yawn,yawn,0.9998867511749268,1,Mild Fatigue
+Open,Open,0.5845972895622253,yawn,yawn,0.9974005818367004,1,Mild Fatigue
+Closed,Closed,0.0008891081670299172,no_yawn,no_yawn,0.01780572347342968,2,Severe Fatigue
+Closed,Closed,0.0007783423061482608,no_yawn,no_yawn,0.016068363562226295,2,Severe Fatigue
+Open,Open,0.9999703168869019,yawn,yawn,0.9947285652160645,1,Mild Fatigue
+Closed,Closed,0.002249469282105565,no_yawn,no_yawn,0.012721450999379158,2,Severe Fatigue
+Closed,Closed,0.0034961081109941006,no_yawn,no_yawn,0.0033319012727588415,2,Severe Fatigue
+Open,Open,0.999931275844574,yawn,yawn,0.998759388923645,1,Mild Fatigue
+Open,Open,0.9974406957626343,yawn,yawn,0.9992748498916626,1,Mild Fatigue
+Closed,Closed,0.002503820462152362,no_yawn,no_yawn,0.0037452708929777145,2,Severe Fatigue
+Open,Open,0.9999750852584839,yawn,yawn,0.9956676959991455,1,Mild Fatigue
+Closed,Closed,0.03926384076476097,no_yawn,no_yawn,0.0190406683832407,2,Severe Fatigue
+Closed,Closed,0.0036809896118938923,no_yawn,no_yawn,0.02960188314318657,2,Severe Fatigue
+Closed,Closed,0.0006984206847846508,no_yawn,no_yawn,0.010606421157717705,2,Severe Fatigue
+Open,Open,0.9993529319763184,yawn,yawn,0.9957482218742371,1,Mild Fatigue
+Closed,Closed,0.058926813304424286,no_yawn,no_yawn,0.0007703276933170855,2,Severe Fatigue
+Open,Open,0.9999898672103882,yawn,yawn,0.9451062083244324,1,Mild Fatigue
+Closed,Closed,0.02449987083673477,no_yawn,no_yawn,0.05168215557932854,2,Severe Fatigue
+Closed,Closed,0.051962412893772125,no_yawn,no_yawn,0.007954657077789307,2,Severe Fatigue
+Open,Open,0.9997057318687439,yawn,yawn,0.9999374747276306,1,Mild Fatigue
+Closed,Closed,0.20883524417877197,no_yawn,no_yawn,0.015029204078018665,2,Severe Fatigue
+Closed,Closed,0.37619826197624207,no_yawn,no_yawn,0.007276015821844339,2,Severe Fatigue
+Open,Open,0.9971939325332642,yawn,yawn,0.9937787652015686,1,Mild Fatigue
+Closed,Closed,0.00211156764999032,no_yawn,no_yawn,0.3310936689376831,2,Severe Fatigue
+Closed,Closed,0.0022459914907813072,no_yawn,no_yawn,0.024709345772862434,2,Severe Fatigue
+Closed,Closed,0.032427407801151276,no_yawn,no_yawn,0.035194072872400284,2,Severe Fatigue
+Closed,Closed,0.002810048870742321,no_yawn,no_yawn,0.004419032949954271,2,Severe Fatigue
+Closed,Closed,0.00011607364285737276,no_yawn,no_yawn,0.0004908983246423304,2,Severe Fatigue
+Open,Open,0.999998152256012,yawn,yawn,0.9995946884155273,1,Mild Fatigue
+Open,Open,0.9999794363975525,yawn,yawn,0.9539927840232849,1,Mild Fatigue
+Open,Open,0.7567843794822693,yawn,no_yawn,0.5779765248298645,0,Alert
+Closed,Closed,0.00027343034162186086,no_yawn,no_yawn,0.021257130429148674,2,Severe Fatigue
+Closed,Closed,0.00013123973621986806,no_yawn,no_yawn,0.001198113546706736,2,Severe Fatigue
+Open,Open,0.9997832775115967,yawn,yawn,0.9091384410858154,1,Mild Fatigue
+Open,Open,0.9999960064888,yawn,yawn,0.9990450143814087,1,Mild Fatigue
+Open,Open,0.9999041557312012,yawn,yawn,0.9993640184402466,1,Mild Fatigue
+Open,Open,0.9999908804893494,yawn,yawn,0.997408926486969,1,Mild Fatigue
+Open,Open,0.9997358322143555,yawn,yawn,0.9950712323188782,1,Mild Fatigue
+Open,Open,0.9793701171875,yawn,yawn,0.9956342577934265,1,Mild Fatigue
+Open,Open,0.9995391368865967,yawn,yawn,0.9999513626098633,1,Mild Fatigue
+Closed,Closed,0.00034134762245230377,no_yawn,no_yawn,0.002960863057523966,2,Severe Fatigue
+Open,Open,0.9990604519844055,yawn,yawn,0.9953609108924866,1,Mild Fatigue
+Open,Open,0.7008859515190125,yawn,yawn,0.9998531937599182,1,Mild Fatigue
+Open,Open,0.9999896287918091,yawn,yawn,0.9609116911888123,1,Mild Fatigue
+Closed,Closed,0.0008602967136539519,no_yawn,no_yawn,0.10371824353933334,2,Severe Fatigue
+Closed,Closed,0.0003128191747236997,no_yawn,no_yawn,0.006250381004065275,2,Severe Fatigue
+Open,Open,0.9999210238456726,yawn,yawn,0.9949908256530762,1,Mild Fatigue
+Closed,Closed,0.0008442706312052906,no_yawn,no_yawn,0.00037031632382422686,2,Severe Fatigue
+Closed,Closed,0.0014136334648355842,no_yawn,no_yawn,0.008710161782801151,2,Severe Fatigue
+Closed,Closed,0.0013932527508586645,no_yawn,no_yawn,0.001604546676389873,2,Severe Fatigue
+Closed,Closed,0.004408122505992651,no_yawn,no_yawn,0.008527325466275215,2,Severe Fatigue
+Open,Open,0.9970779418945312,yawn,yawn,0.9774839878082275,1,Mild Fatigue
+Closed,Closed,0.0018397158710286021,no_yawn,no_yawn,0.003819645382463932,2,Severe Fatigue
+Closed,Closed,0.005205163732171059,no_yawn,no_yawn,0.0012822450371459126,2,Severe Fatigue
+Open,Open,0.997907280921936,yawn,yawn,0.9979010224342346,1,Mild Fatigue
+Open,Open,0.9959250092506409,yawn,yawn,0.9797642827033997,1,Mild Fatigue
+Open,Open,0.999367892742157,yawn,yawn,0.9821615219116211,1,Mild Fatigue
+Closed,Closed,0.0015928122447803617,no_yawn,no_yawn,0.0020604999735951424,2,Severe Fatigue
+Closed,Closed,0.004163034725934267,no_yawn,no_yawn,0.03213275969028473,2,Severe Fatigue
+Closed,Closed,0.00432366319000721,no_yawn,no_yawn,0.0036179106682538986,2,Severe Fatigue
+Open,Open,0.999967634677887,yawn,yawn,0.9993019700050354,1,Mild Fatigue
+Open,Open,0.9995604157447815,yawn,no_yawn,0.5821270942687988,0,Alert
+Open,Open,0.9930804371833801,yawn,yawn,0.9878878593444824,1,Mild Fatigue
+Open,Open,0.9897040724754333,yawn,yawn,0.995805025100708,1,Mild Fatigue
+Open,Open,0.9999162554740906,yawn,yawn,0.9980649352073669,1,Mild Fatigue
+Closed,Closed,0.007607283536344767,no_yawn,no_yawn,0.010624630376696587,2,Severe Fatigue
+Open,Open,0.999996542930603,yawn,yawn,0.9973130226135254,1,Mild Fatigue
+Open,Open,0.9978497624397278,yawn,yawn,0.9880666732788086,1,Mild Fatigue
+Open,Open,0.9999951720237732,yawn,yawn,0.9935248494148254,1,Mild Fatigue
+Open,Open,0.9996260404586792,yawn,yawn,0.9999436140060425,1,Mild Fatigue
+Closed,Closed,0.006983260624110699,no_yawn,no_yawn,0.0016726385802030563,2,Severe Fatigue
+Open,Open,0.9997053742408752,yawn,yawn,0.9942278265953064,1,Mild Fatigue
+Open,Open,0.9999828934669495,yawn,yawn,0.8749861121177673,1,Mild Fatigue
+Open,Open,0.9625802636146545,yawn,yawn,0.998771071434021,1,Mild Fatigue
+Open,Open,0.9994053244590759,yawn,yawn,0.9934841394424438,1,Mild Fatigue
+Open,Open,0.9999991059303284,yawn,yawn,0.999442994594574,1,Mild Fatigue
+Open,Open,0.9987223744392395,yawn,yawn,0.9894205331802368,1,Mild Fatigue
+Closed,Closed,0.00026623308076523244,no_yawn,no_yawn,0.014102437533438206,2,Severe Fatigue
+Open,Open,0.9999620318412781,yawn,yawn,0.9981106519699097,1,Mild Fatigue
+Closed,Closed,0.0009557460434734821,no_yawn,no_yawn,0.007994621060788631,2,Severe Fatigue
+Closed,Closed,8.891814650269225e-05,no_yawn,no_yawn,0.3928605020046234,2,Severe Fatigue
+Closed,Closed,1.1043186532333493e-05,no_yawn,no_yawn,0.013832983560860157,2,Severe Fatigue
+Open,Open,0.9987828731536865,yawn,yawn,0.9103685021400452,1,Mild Fatigue
+Closed,Closed,0.0004186890728306025,no_yawn,no_yawn,0.0018455716781318188,2,Severe Fatigue
+Closed,Closed,0.0014045493444427848,no_yawn,no_yawn,0.29456067085266113,2,Severe Fatigue
+Closed,Closed,0.0010901312343776226,no_yawn,no_yawn,0.11332722008228302,2,Severe Fatigue
+Open,Open,0.9999973177909851,yawn,yawn,0.9823886156082153,1,Mild Fatigue
+Open,Open,0.9997926354408264,yawn,yawn,0.9595420360565186,1,Mild Fatigue
+Closed,Closed,0.0002862849796656519,no_yawn,no_yawn,0.06484552472829819,2,Severe Fatigue
+Open,Open,0.9990954995155334,yawn,yawn,0.9997778534889221,1,Mild Fatigue
+Open,Open,0.9981579184532166,yawn,yawn,0.9891614317893982,1,Mild Fatigue
+Open,Open,0.9999887943267822,yawn,yawn,0.995676577091217,1,Mild Fatigue
+Open,Open,0.9999979138374329,yawn,yawn,0.8489456176757812,1,Mild Fatigue
+Open,Open,0.9999975562095642,yawn,yawn,0.9997486472129822,1,Mild Fatigue
+Closed,Closed,0.02915787696838379,no_yawn,no_yawn,0.2718105912208557,2,Severe Fatigue
+Open,Open,0.9597452282905579,yawn,yawn,0.8604246973991394,1,Mild Fatigue
+Closed,Closed,0.0007606960134580731,no_yawn,no_yawn,0.00035685254260897636,2,Severe Fatigue
+Closed,Closed,0.02407984621822834,no_yawn,no_yawn,0.006371390074491501,2,Severe Fatigue
+Closed,Closed,0.2374034821987152,no_yawn,no_yawn,0.008262117393314838,2,Severe Fatigue
+Open,Open,0.9923704266548157,yawn,yawn,0.9999353289604187,1,Mild Fatigue
+Closed,Closed,0.0014288430102169514,no_yawn,no_yawn,0.003090588143095374,2,Severe Fatigue
+Closed,Closed,0.0021430575288832188,no_yawn,yawn,0.854804515838623,2,Severe Fatigue
+Closed,Closed,0.00018789629393722862,yawn,yawn,0.994158923625946,2,Severe Fatigue
+Open,Open,0.9844698905944824,yawn,yawn,0.9990140199661255,1,Mild Fatigue
+Open,Open,0.9981573820114136,yawn,yawn,0.9953083992004395,1,Mild Fatigue
+Closed,Closed,0.00619595218449831,no_yawn,no_yawn,0.02990376204252243,2,Severe Fatigue
+Open,Open,0.9997818470001221,yawn,yawn,0.9987988471984863,1,Mild Fatigue
+Open,Open,0.9999695420265198,yawn,yawn,0.9828962087631226,1,Mild Fatigue
+Open,Open,0.9999426603317261,yawn,yawn,0.8210802674293518,1,Mild Fatigue
+Closed,Closed,0.004509816411882639,no_yawn,no_yawn,0.004882837645709515,2,Severe Fatigue
+Closed,Closed,0.028294645249843597,no_yawn,no_yawn,0.03568441420793533,2,Severe Fatigue
+Open,Open,0.9998481869697571,yawn,yawn,0.9847110509872437,1,Mild Fatigue
+Closed,Closed,0.15217870473861694,no_yawn,no_yawn,0.03262430429458618,2,Severe Fatigue
+Open,Open,0.9983928203582764,yawn,yawn,0.989496111869812,1,Mild Fatigue
+Closed,Closed,0.00023664314358029515,no_yawn,no_yawn,0.002820792142301798,2,Severe Fatigue
+Open,Open,0.9996247887611389,yawn,yawn,0.7036992311477661,1,Mild Fatigue
+Open,Open,0.9918602705001831,yawn,yawn,0.9889713525772095,1,Mild Fatigue
+Open,Open,0.9999967217445374,yawn,yawn,0.6990025043487549,1,Mild Fatigue
+Closed,Closed,1.3358444448385853e-06,no_yawn,no_yawn,0.15202108025550842,2,Severe Fatigue
+Open,Open,0.9984821677207947,yawn,yawn,0.9981527924537659,1,Mild Fatigue
+Open,Open,0.9999932646751404,yawn,yawn,0.9997914433479309,1,Mild Fatigue
+Open,Open,0.9999582171440125,yawn,yawn,0.8876690864562988,1,Mild Fatigue
+Closed,Closed,0.004957269877195358,no_yawn,no_yawn,0.002574882935732603,2,Severe Fatigue
+Closed,Closed,5.7034667406696826e-05,no_yawn,no_yawn,0.5022630095481873,2,Severe Fatigue
+Open,Open,0.999966561794281,yawn,yawn,0.9901270866394043,1,Mild Fatigue
+Open,Open,0.9993717074394226,yawn,yawn,0.9996891021728516,1,Mild Fatigue
+Closed,Closed,0.00041403714567422867,no_yawn,no_yawn,0.0005037096561864018,2,Severe Fatigue
+Closed,Closed,0.0007057404727675021,no_yawn,no_yawn,0.04087211936712265,2,Severe Fatigue
+Open,Open,0.958212673664093,yawn,yawn,0.99918532371521,1,Mild Fatigue
+Closed,Closed,0.002005294431000948,no_yawn,no_yawn,0.0017404723912477493,2,Severe Fatigue
+Closed,Closed,0.02122443914413452,no_yawn,no_yawn,0.015140729956328869,2,Severe Fatigue
+Open,Open,0.9673449993133545,yawn,yawn,0.999214231967926,1,Mild Fatigue
+Open,Open,0.9992318749427795,yawn,yawn,0.9997953772544861,1,Mild Fatigue
+Closed,Closed,0.0004788100195582956,no_yawn,no_yawn,0.014210590161383152,2,Severe Fatigue
+Open,Open,0.9996061325073242,yawn,yawn,0.9477218985557556,1,Mild Fatigue
+Open,Open,0.9999995827674866,no_yawn,no_yawn,0.0009530408424325287,0,Alert
+Closed,Closed,0.007563430815935135,no_yawn,no_yawn,0.20724543929100037,2,Severe Fatigue
+Closed,Closed,0.009970641694962978,no_yawn,no_yawn,0.00019572545716073364,2,Severe Fatigue
+Closed,Closed,0.04857533425092697,yawn,yawn,0.99775630235672,2,Severe Fatigue
+Open,Open,0.9947303533554077,yawn,yawn,0.999056875705719,1,Mild Fatigue
+Open,Open,0.9992350339889526,yawn,yawn,0.9507032036781311,1,Mild Fatigue
+Open,Open,0.9974484443664551,no_yawn,no_yawn,0.002813870320096612,0,Alert
+Closed,Closed,0.00013237970415502787,no_yawn,yawn,0.76200932264328,2,Severe Fatigue
+Closed,Closed,0.00296713225543499,no_yawn,no_yawn,0.017571933567523956,2,Severe Fatigue
+Closed,Closed,0.0031256522051990032,yawn,yawn,0.9974903464317322,2,Severe Fatigue
+Open,Open,0.9998167753219604,yawn,yawn,0.9842054843902588,1,Mild Fatigue
+Open,Open,0.9530865550041199,no_yawn,no_yawn,0.001986398594453931,0,Alert
+Closed,Closed,0.0008958528633229434,no_yawn,no_yawn,0.011803233064711094,2,Severe Fatigue
+Closed,Closed,0.1283186823129654,no_yawn,no_yawn,0.018739445134997368,2,Severe Fatigue
+Closed,Closed,0.0015771150356158614,no_yawn,no_yawn,0.0008156811236403883,2,Severe Fatigue
+Closed,Closed,0.014646771363914013,no_yawn,no_yawn,0.09097852557897568,2,Severe Fatigue
+Closed,Closed,0.00347397243604064,no_yawn,no_yawn,0.2244328409433365,2,Severe Fatigue
+Closed,Closed,0.00014092595665715635,no_yawn,no_yawn,0.011112596839666367,2,Severe Fatigue
+Closed,Closed,0.0008999706478789449,no_yawn,no_yawn,0.05804606154561043,2,Severe Fatigue
+Closed,Closed,0.002467990154400468,no_yawn,no_yawn,0.006422781851142645,2,Severe Fatigue
+Closed,Closed,0.05848501995205879,no_yawn,no_yawn,0.002854177262634039,2,Severe Fatigue
+Closed,Closed,0.0003581488854251802,yawn,yawn,0.995344340801239,2,Severe Fatigue
+Open,Open,0.9999410510063171,no_yawn,no_yawn,0.207780122756958,0,Alert
+Closed,Closed,0.0008363400702364743,yawn,yawn,0.9978494048118591,2,Severe Fatigue
+Open,Open,0.9997829794883728,no_yawn,no_yawn,0.0025584932882338762,0,Alert
+Closed,Closed,0.04019874706864357,yawn,yawn,0.9921951293945312,2,Severe Fatigue
+Open,Open,0.9999997019767761,no_yawn,no_yawn,0.004755849484354258,0,Alert
+Closed,Closed,0.020377367734909058,no_yawn,no_yawn,0.0722043365240097,2,Severe Fatigue
+Closed,Closed,1.7041560568031855e-05,no_yawn,no_yawn,0.00507541885599494,2,Severe Fatigue
+Closed,Closed,0.024205239489674568,no_yawn,no_yawn,0.0002388081920798868,2,Severe Fatigue
+Closed,Closed,0.0010930929565802217,no_yawn,no_yawn,0.0006973259733058512,2,Severe Fatigue
+Closed,Closed,0.06424082815647125,yawn,yawn,0.9911835789680481,2,Severe Fatigue
+Open,Open,0.9998539686203003,no_yawn,no_yawn,0.03808074817061424,0,Alert
+Closed,Closed,0.007435488514602184,yawn,yawn,0.8895047307014465,2,Severe Fatigue
+Open,Open,0.975750207901001,no_yawn,no_yawn,0.008646201342344284,0,Alert
+Closed,Closed,0.004086296074092388,yawn,yawn,0.9998929500579834,2,Severe Fatigue
+Open,Open,0.9999843835830688,no_yawn,no_yawn,0.0007116089691407979,0,Alert
+Closed,Closed,0.041081253439188004,no_yawn,no_yawn,0.09911191463470459,2,Severe Fatigue
+Closed,Closed,0.03601044788956642,yawn,yawn,0.999472439289093,2,Severe Fatigue
+Open,Open,0.999998927116394,yawn,yawn,0.9992314577102661,1,Mild Fatigue
+Open,Open,1.0,yawn,yawn,0.9799600839614868,1,Mild Fatigue
+Open,Open,0.9803997278213501,yawn,yawn,0.6822880506515503,1,Mild Fatigue
+Open,Open,0.9985573291778564,yawn,yawn,0.9925564527511597,1,Mild Fatigue
+Open,Open,0.9999866485595703,no_yawn,no_yawn,0.0031478418968617916,0,Alert
+Closed,Closed,0.010225508362054825,no_yawn,no_yawn,0.0005959614645689726,2,Severe Fatigue
+Closed,Closed,0.0008752570720389485,no_yawn,no_yawn,0.09964098036289215,2,Severe Fatigue
+Closed,Closed,0.0009366637677885592,yawn,yawn,0.9998689889907837,2,Severe Fatigue
+Open,Open,0.9999951124191284,no_yawn,no_yawn,0.3438248336315155,0,Alert
+Closed,Closed,0.02422158047556877,yawn,yawn,0.9943777918815613,2,Severe Fatigue
+Open,Open,0.999656617641449,yawn,yawn,0.9944105744361877,1,Mild Fatigue
+Open,Open,0.9999633431434631,no_yawn,no_yawn,0.00872502475976944,0,Alert
+Closed,Closed,0.0005084818112663925,yawn,yawn,0.9994143843650818,2,Severe Fatigue
+Open,Open,0.9347045421600342,no_yawn,no_yawn,0.0007460133056156337,0,Alert
+Closed,Closed,0.00010439076868351549,yawn,yawn,0.8474878668785095,2,Severe Fatigue
+Open,Open,0.999991774559021,no_yawn,no_yawn,0.007025294471532106,0,Alert
+Closed,Closed,0.00957999937236309,yawn,yawn,0.9856225848197937,2,Severe Fatigue
+Open,Open,0.9997034668922424,yawn,yawn,0.947998046875,1,Mild Fatigue
+Open,Open,0.9999785423278809,yawn,yawn,0.9996064901351929,1,Mild Fatigue
+Open,Open,0.9925779104232788,no_yawn,no_yawn,0.0006175039452500641,0,Alert
+Open,Open,0.9998102784156799,yawn,yawn,0.9989992380142212,1,Mild Fatigue
+Closed,Closed,0.026767853647470474,no_yawn,no_yawn,0.0031055344734340906,2,Severe Fatigue
+Open,Open,1.0,no_yawn,no_yawn,0.0012503749458119273,0,Alert
+Closed,Closed,0.0032115315552800894,no_yawn,no_yawn,0.01578572392463684,2,Severe Fatigue
+Closed,Closed,0.00841184426099062,yawn,yawn,0.9929757118225098,2,Severe Fatigue
+Closed,Closed,0.1674044132232666,yawn,yawn,0.9875065088272095,2,Severe Fatigue
+Open,Open,0.9972488880157471,yawn,yawn,0.9961373805999756,1,Mild Fatigue
+Open,Open,0.999916672706604,no_yawn,no_yawn,7.579119846923277e-05,0,Alert
+Open,Open,0.9999927282333374,yawn,yawn,0.9952440857887268,1,Mild Fatigue
+Closed,Closed,0.029885828495025635,no_yawn,no_yawn,0.0008354858728125691,2,Severe Fatigue
+Open,Open,0.9992337822914124,yawn,yawn,0.9991543292999268,1,Mild Fatigue
+Closed,Closed,0.036843184381723404,no_yawn,no_yawn,0.011059042997658253,2,Severe Fatigue
+Open,Open,0.9941800236701965,yawn,yawn,0.9878312349319458,1,Mild Fatigue
+Closed,Closed,0.0027945865876972675,yawn,yawn,0.9929068088531494,2,Severe Fatigue
+Open,Open,0.955256462097168,no_yawn,no_yawn,0.022802673280239105,0,Alert
